@@ -10,3 +10,8 @@
   to = "https://minesweeper.kittdans.cloud/:splat"
   status = 200
   force = true
+[[redirects]]
+  from = "https://musicalchairs.dbailey.dev/*"
+  to = "https://musicalchairs.kittdans.cloud/:splat"
+  status = 200
+  force = true
